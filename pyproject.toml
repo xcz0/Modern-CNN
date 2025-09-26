@@ -1,0 +1,19 @@
+[project]
+name = "modern-cnn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "torchvision",
+    "torchviz",
+    "timm",
+    "lightning",
+    "pyyaml",
+    "matplotlib",
+    "seaborn",
+]
+
+[dependency-groups]
+dev = ["ipykernel", "ipywidgets", "jupyter", "pytest"]
