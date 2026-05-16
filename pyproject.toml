@@ -13,7 +13,10 @@ dependencies = [
     "pyyaml",
     "matplotlib",
     "seaborn",
+    "tensorboard",
+    "torchmetrics",
+    "loguru",
 ]
 
 [dependency-groups]
-dev = ["ipykernel", "ipywidgets", "jupyter", "pytest"]
+dev = ["ipykernel", "ipywidgets", "jupyter", "pytest", "ruff"]
